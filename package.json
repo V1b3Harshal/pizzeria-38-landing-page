@@ -1,0 +1,8 @@
+{
+  "name": "pizzeria-38-landing-page",
+  "version": "1.0.0",
+  "description": "Static landing page for Pizzeria 38",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  }
+}
